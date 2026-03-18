@@ -1,0 +1,14 @@
+# MCP Protocol
+mcp>=1.0.0
+
+# HTTP Client
+httpx>=0.27.0
+
+# Environment
+python-dotenv>=1.0.0
+
+# Logging
+loguru>=0.7.0
+
+# HTML Parsing (可选，用于解析搜索结果)
+beautifulsoup4>=4.12.0
